@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+
+# Java/Maven
+**/target/
+**/.mvn/
+
+# Logs
+*.log
